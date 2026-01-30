@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TESLA LOGISTICS | Global Dispatch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="command-center">
+
+<header>
+    <div class="header-inner">
+        <div class="brand">
+            <span class="logo-main">TESLA</span>
+            <span class="logo-sub">LOGISTICS</span>
+        </div>
+        <nav>
+            <a href="index.html" class="active">Dispatch</a>
+            <a href="about.html">About</a>
+        </nav>
+    </div>
+</header>
+
+<div class="live-status-bar">
+    <div class="status-indicator">● LIVE FEED</div>
+    <div class="ticker-content" id="tickerText">Awaiting satellite uplink...</div>
+</div>
+
+<main>
+    <section class="tracking-panel">
+        <div class="panel-header">GLOBAL ASSET TRACKING</div>
+        <div class="input-group">
+            <input type="text" id="trackingInput" placeholder="Enter Consignment ID (e.g. IT-774B)">
+            <button onclick="track()">SECURE LOCATE</button>
+        </div>
+        <div id="trackResult"></div>
+    </section>
+
+    <section class="fleet-grid">
+        <div class="stat-card">
+            <span class="label">ACTIVE FLEET</span>
+            <span class="value">1,248</span>
+        </div>
+        <div class="stat-card">
+            <span class="label">TRANSIT ACCURACY</span>
+            <span class="value">99.8%</span>
+        </div>
+        <div class="stat-card highlight">
+            <span class="label">NEXT ARRIVAL</span>
+            <span class="value" id="nextArrival">ITALY - 2H 15M</span>
+        </div>
+    </section>
+
+    <section class="operations">
+        <h3>OPERATIONAL FOOTPRINT</h3>
+        <div class="grid">
+            <div class="op-card"><img src="https://images.unsplash.com/photo-1549924231-f129b911e442" alt="Port Operations"></div>
+            <div class="op-card"><img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2" alt="Fleet Transport"></div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>SECURE LOGISTICS ENCRYPTION: AES-256 ACTIVE</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
